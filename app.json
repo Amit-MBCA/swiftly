@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Swiftly",
+    "slug": "Swiftly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/swiftly-logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/swiftly-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Swiftly needs your location to find nearby drivers, show accurate pickup points, and give you a smooth ride.",
+          "locationAlwaysAndWhenInUsePermission": "Swiftly needs your location to find nearby drivers, show accurate pickup points, and give you a smooth ride."
+        }
+      ],
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "enableSceneSupport": true
+          }
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rahulthakurformedics.Swiftly",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAOiId9RuxateADuVwxPeDfGd3n6B224h8"
+        }
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Swiftly needs your location to find nearby drivers, show accurate pickup points, and give you a smooth ride.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Swiftly needs your location to find nearby drivers, show accurate pickup points, and give you a smooth ride."
+      }
+    },
+    "android": {
+      "package": "com.rahulthakurformedics.Swiftly",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAOiId9RuxateADuVwxPeDfGd3n6B224h8"
+        }
+      },
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/swiftly-logo.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/swiftly-logo.png"
+    }
+  }
+}
